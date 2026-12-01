@@ -232,7 +232,7 @@ table.comp td.proj.p1, table.comp th.proj.p1 { border-right: 1px solid var(--rul
   <main class="painel" id="painel" role="tabpanel"></main>
 
   <footer>
-    <span>Fonte: <span id="fonte"></span>. <span id="nota-proj"></span> Mundo = soma dos países do USDA. Arroz em base beneficiada.</span>
+    <span>Fonte: <span id="fonte"></span>. <span id="nota-proj"></span></span>
     <span>Dados até <strong id="ate"></strong> · atualizado em <strong id="atualizado"></strong></span>
     <span class="credito">© FARSUL Big Data · Reprodução permitida desde que citada a fonte: Sistema FARSUL · <a href="https://www2.farsul.org.br/bigdata/" target="_blank" rel="noopener">farsul.org.br/bigdata</a></span>
   </footer>
@@ -291,7 +291,7 @@ const D = {"id":"usda-graos","titulo":"Fundamentos do Mercado Mundial de Grãos"
   const rotAno0 = i => ANOS[i] + "/" + String(ANOS[i] + 1).slice(2);
   const estimado = i => i === ULT;                               // safra mais recente = projeção do USDA
   const rotAno = i => rotAno0(i) + (estimado(i) ? "*" : "");
-  const notaProj = () => "* " + rotAno0(ULT) + ": projeção do USDA de " + DADOS_ATE + ".";
+  const notaProj = () => "* " + rotAno0(ULT) + ": projeção.";
   const notaEst = idx => idx.some(estimado) ? notaProj() : "";
   const dicaAno = i => "Safra " + rotAno0(i) + (i === ULT ? " · projeção" : "");
   function val(prod, pais, atr, i) {
