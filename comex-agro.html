@@ -61,7 +61,7 @@ h1{margin:0;font-size:clamp(20px,2.6vw,26px);line-height:1.2;font-weight:700;tex
 .logo-wrap{background:#ffffff;border-radius:8px;padding:4px 8px;display:flex}
 /* abas e filtros */
 .bar{display:grid;gap:12px}
-.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:thin;border-bottom:1px solid var(--rule);margin-inline:-4px;padding-inline:4px}
+.tabs{display:flex;flex-wrap: wrap; gap:4px;overflow: visible;border-bottom:1px solid var(--rule);margin-inline:-4px;padding-inline:4px}
 .tabs button{font:inherit;font-size:14px;border:0;background:transparent;color:var(--ink-2);padding:10px 12px 9px;cursor:pointer;white-space:nowrap;border-bottom:3px solid transparent;margin-bottom:-1px}
 .tabs button[aria-selected="true"]{color:var(--ink);font-weight:500;border-bottom-color:var(--brand)}
 .tabs button:hover:not([aria-selected="true"]){color:var(--ink);background:var(--brand-soft);border-radius:6px 6px 0 0}
